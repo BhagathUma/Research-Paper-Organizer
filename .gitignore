@@ -1,2 +1,4 @@
 paper_embeddings.npy
 paper_clusters.npy
+__pycache__/
+clustered_papers/

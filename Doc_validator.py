@@ -4,6 +4,9 @@ import numpy as np
 import sentence_transformers 
 from sentence_transformers import SentenceTransformer
 
+import Folder_Organizer
+import Cluster_Maker
+
 DIR = "D:\VIT\sem 6\WRM\DA"
 OUTPUT_EMBEDDING_FILE = "paper_embeddings.npy"
 
@@ -113,6 +116,8 @@ def main():
 
 if __name__ == "__main__":
     main()
+    Cluster_Maker.main()
+    Folder_Organizer.main()
 
 
 

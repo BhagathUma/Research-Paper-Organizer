@@ -69,5 +69,5 @@ def main():
     print(f"Output directory: {OUTPUT_BASE_DIR}")
 
 
-if __name__ == "__main__":
-    main()
+# if __name__ == "__main__":
+#     main()
