@@ -4,7 +4,7 @@ import numpy as np
 import sentence_transformers 
 from sentence_transformers import SentenceTransformer
 
-DIR = "D:\VIT\sem 7\Mini Project"
+DIR = "D:\VIT\sem 6\WRM\DA"
 OUTPUT_EMBEDDING_FILE = "paper_embeddings.npy"
 
 valid_extensions = [".pdf", ".docx"]
